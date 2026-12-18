@@ -664,6 +664,7 @@ const CertificationCard = ({ title, issuer, code, logo, link }) => (
   </a>
 );
 
+// button
 const SocialButton = ({ href, icon, label }) => (
   <a 
     href={href} 

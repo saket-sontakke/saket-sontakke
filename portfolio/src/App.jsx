@@ -151,11 +151,11 @@ const Portfolio = () => {
             >
               Saket <br/> Sontakke
             </h1>
-            <p className="text-xl text-[#5c4239] mb-8 leading-relaxed text-justify">
+            {/* <p className="text-xl text-[#5c4239] mb-8 leading-relaxed text-justify">
               Undergraduate student with a strong academic background and a keen interest in multidisciplinary projects. 
               Proficient in Python and C++, passionate about Parallel Processing, Machine Learning, and experienced in web development, 
               enabling effective contributions to both AI-ML and full-stack projects.
-            </p>
+            </p> */}
             <div className="flex flex-wrap gap-4">
               <a 
                 href={resumePdf} 

@@ -8,6 +8,7 @@ import { db } from "./firebase";
 // Images
 import photo from './assets/photo.jpg';
 import mitLogo from './assets/MIT-WPU.png';
+import vitLogo from './assets/vit-logo.png';
 import iitbLogo from './assets/IITB.png';
 import hinweisLogo from './assets/Hinweis.png';
 import edtechLogo from './assets/EdTech.png';
@@ -209,94 +210,37 @@ const Portfolio = () => {
                     <p className="text-[#5c4239] font-medium">Dr. Vishwanath Karad MIT World Peace University</p>
                   </div>
                   <div className="mt-2 md:mt-0 text-right">
-                    <span className="block text-[#8c6b5d] font-mono font-bold">Aug 2022 - Present</span>
+                    <span className="block text-[#8c6b5d] font-mono font-bold">Aug 2022 - May 2026</span>
                     <span className="block text-sm text-[#5c4239] font-bold">CGPA: 8.55</span>
                   </div>
                 </div>
               </div>
             </div>
+
+            <div className="bg-[#f0ece6] p-8 rounded-2xl border border-[#dcd6ce] hover:border-[#8c6b5d] transition-colors">
+            <div className="flex flex-col md:flex-row gap-6 items-start">
+              
+              <div className="flex-shrink-0 bg-white p-2 rounded-lg border border-[#dcd6ce]">
+                <img src={vitLogo} alt="VIT Logo" className="h-16 w-auto object-contain" />
+              </div>
+
+              <div className="flex-grow w-full">
+                <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
+                  <div>
+                    <h3 className="text-xl font-bold text-[#3e2c26]">Master of Technology in CSE</h3>
+                    <p className="text-[#5c4239] font-medium">Vellore Institute of Technology</p>
+                  </div>
+                  <div className="mt-2 md:mt-0 text-right">
+                    <span className="block text-[#8c6b5d] font-mono font-bold">July 2026 - Present</span>
+                    <span className="block text-sm text-[#5c4239] font-bold">CGPA: N/A</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+              
           </div>
         </div>
       </section>
-
-      {/* Experience Section
-      <section id="experience" className="py-24 px-4 bg-[#e6ded5]">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold mb-16 flex items-center gap-3">
-            <span className="w-12 h-1 bg-[#8c6b5d]"></span> Experience
-          </h2>
-          
-          <div className="relative border-l-2 border-[#8c6b5d] ml-4 md:ml-10 pl-8 md:pl-12 pb-12">
-            <span className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-[#3e2c26] border-2 border-[#f0ece6]"></span>
-            
-            <div className="flex flex-col md:flex-row gap-6 items-start">
-               <div className="hidden md:block flex-shrink-0 bg-white p-2 rounded-lg border border-[#dcd6ce] shadow-sm">
-                 <img src={iitbLogo} alt="IIT Bombay Logo" className="h-16 w-auto object-contain" />
-               </div>
-
-               <div className="flex-grow w-full">
-                  <div className="flex flex-col sm:flex-row sm:items-start justify-between mb-4">
-                    
-                    <div>
-                        <h3 className="text-2xl font-bold text-[#3e2c26]">Research Intern</h3>
-                        <div className="text-lg font-semibold text-[#5c4239] mt-1">
-                             Centre for Educational Technology, IIT Bombay
-                        </div>
-                    </div>
-
-                    <div className="flex flex-col sm:items-end mt-2 sm:mt-0 text-left sm:text-right">
-                        <span className="text-[#8c6b5d] font-mono font-bold block">
-                            June 2025 - Dec 2025
-                        </span>
-                        
-                        <a 
-                            href={internshipLetter}
-                            target="_blank" 
-                            rel="noreferrer"
-                            className="group inline-flex items-center gap-1.5 text-xs font-bold text-[#3e2c26] hover:text-[#8c6b5d] mt-1.5 transition-colors tracking-wide underline underline-offset-2"
-                        >
-                            View Completion Letter
-                            <ExternalLink size={12} className="group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform duration-300" />
-                        </a>
-                    </div>
-                  </div>
-                  
-                  <div className="md:hidden mb-4 bg-white inline-block p-2 rounded-lg border border-[#dcd6ce]">
-                      <img src={iitbLogo} alt="IIT Bombay Logo" className="h-12 w-auto object-contain" />
-                  </div>
-
-                  <ul className="space-y-3 text-[#5c4239] list-disc ml-4 leading-relaxed text-justify">
-                    <li>Developed "QUAiL", a web-based qualitative data analysis tool for textual data with integrated automated transcription.</li>
-                    <li>Integrated quantitative statistical testing using Python/Flask microservices.</li>
-                    <li>
-                      Work published and presented at{' '}
-                      <a 
-                        href="https://icce2025.study.iitm.ac.in/" 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="inline-flex items-baseline gap-1 font-bold text-[#3e2c26] hover:text-[#8c6b5d] underline underline-offset-2 transition-colors"
-                      >
-                        ICCE 2025
-                        <ExternalLink size={10} className="self-center" />
-                      </a>{' '}
-                      and{' '}
-                      <a 
-                        href="https://sites.google.com/view/t4e2025" 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="inline-flex items-baseline gap-1 font-bold text-[#3e2c26] hover:text-[#8c6b5d] underline underline-offset-2 transition-colors"
-                      >
-                        T4E 2025
-                        <ExternalLink size={10} className="self-center" />
-                      </a>
-                      .
-                    </li>
-                  </ul>
-               </div>
-            </div>
-          </div>
-        </div>
-      </section> */}
 
         {/* Experience Section */}
       <section id="experience" className="py-24 px-4 bg-[#e6ded5]">

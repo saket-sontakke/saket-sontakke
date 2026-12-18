@@ -152,11 +152,6 @@ const Portfolio = () => {
             >
               Saket <br/> Sontakke
             </h1>
-            {/* <p className="text-xl text-[#5c4239] mb-8 leading-relaxed text-justify">
-              Undergraduate student with a strong academic background and a keen interest in multidisciplinary projects. 
-              Proficient in Python and C++, passionate about Parallel Processing, Machine Learning, and experienced in web development, 
-              enabling effective contributions to both AI-ML and full-stack projects.
-            </p> */}
             <div className="flex flex-wrap gap-4">
               <a 
                 href={resumePdf} 
@@ -193,56 +188,56 @@ const Portfolio = () => {
       <section id="education" className="scroll-mt-16 py-12 md:py-14 md:pb-20 pb-18 px-4 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-12 flex items-center gap-3 text-[#3e2c26]">
-              <GraduationCap className="text-[#8c6b5d]" size={32} /> Education
+            <GraduationCap className="text-[#8c6b5d]" size={32} /> Education
           </h2>
-          
-          <div className="bg-[#f0ece6] p-8 rounded-2xl border border-[#dcd6ce] hover:border-[#8c6b5d] transition-colors">
-            <div className="flex flex-col md:flex-row gap-6 items-start">
-              
-              <div className="flex-shrink-0 bg-white p-2 rounded-lg border border-[#dcd6ce]">
-                <img src={mitLogo} alt="MIT-WPU Logo" className="h-16 w-auto object-contain" />
-              </div>
-
-              <div className="flex-grow w-full">
-                <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
-                  <div>
-                    <h3 className="text-xl font-bold text-[#3e2c26]">Bachelor of Technology in CSE</h3>
-                    <p className="text-[#5c4239] font-medium">Dr. Vishwanath Karad MIT World Peace University</p>
-                  </div>
-                  <div className="mt-2 md:mt-0 text-right">
-                    <span className="block text-[#8c6b5d] font-mono font-bold">Aug 2022 - May 2026</span>
-                    <span className="block text-sm text-[#5c4239] font-bold">CGPA: 8.55</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
+      
+          <div className="space-y-6">
+            {/* MIT-WPU */}
             <div className="bg-[#f0ece6] p-8 rounded-2xl border border-[#dcd6ce] hover:border-[#8c6b5d] transition-colors">
-            <div className="flex flex-col md:flex-row gap-6 items-start">
-              
-              <div className="flex-shrink-0 bg-white p-2 rounded-lg border border-[#dcd6ce]">
-                <img src={vitLogo} alt="VIT Logo" className="h-16 w-auto object-contain" />
-              </div>
-
-              <div className="flex-grow w-full">
-                <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
-                  <div>
-                    <h3 className="text-xl font-bold text-[#3e2c26]">Master of Technology in CSE</h3>
-                    <p className="text-[#5c4239] font-medium">Vellore Institute of Technology</p>
-                  </div>
-                  <div className="mt-2 md:mt-0 text-right">
-                    <span className="block text-[#8c6b5d] font-mono font-bold">July 2026 - Present</span>
-                    <span className="block text-sm text-[#5c4239] font-bold">CGPA: N/A</span>
+              <div className="flex flex-col md:flex-row gap-6 items-start">
+                <div className="flex-shrink-0 bg-white p-2 rounded-lg border border-[#dcd6ce]">
+                  <img src={mitLogo} alt="MIT-WPU Logo" className="h-16 w-auto object-contain" />
+                </div>
+                <div className="flex-grow w-full">
+                  <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
+                    <div>
+                      <h3 className="text-xl font-bold text-[#3e2c26]">Bachelor of Technology in CSE</h3>
+                      <p className="text-[#5c4239] font-medium">Dr. Vishwanath Karad MIT World Peace University</p>
+                    </div>
+                    <div className="mt-2 md:mt-0 text-right">
+                      <span className="block text-[#8c6b5d] font-mono font-bold">Aug 2022 - May 2026</span>
+                      <span className="block text-sm text-[#5c4239] font-bold">CGPA: 8.55</span>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-              
+      
+            {/* VIT */}
+            <div className="bg-[#f0ece6] p-8 rounded-2xl border border-[#dcd6ce] hover:border-[#8c6b5d] transition-colors">
+              <div className="flex flex-col md:flex-row gap-6 items-start">
+                <div className="flex-shrink-0 bg-white p-2 rounded-lg border border-[#dcd6ce]">
+                  <img src={vitLogo} alt="VIT Logo" className="h-16 w-auto object-contain" />
+                </div>
+                <div className="flex-grow w-full">
+                  <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
+                    <div>
+                      <h3 className="text-xl font-bold text-[#3e2c26]">Master of Technology in CSE</h3>
+                      <p className="text-[#5c4239] font-medium">Vellore Institute of Technology</p>
+                    </div>
+                    <div className="mt-2 md:mt-0 text-right">
+                      <span className="block text-[#8c6b5d] font-mono font-bold">July 2026 - Present</span>
+                      <span className="block text-sm text-[#5c4239] font-bold">CGPA: N/A</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
-
-        {/* Experience Section */}
+      
+      {/* Experience Section */}
       <section id="experience" className="py-24 px-4 bg-[#e6ded5]">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-16 flex items-center gap-3">

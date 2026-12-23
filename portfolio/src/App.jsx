@@ -206,7 +206,7 @@ const Portfolio = () => {
                     </div>
                     <div className="mt-2 md:mt-0 text-right">
                       <span className="block text-[#8c6b5d] font-mono font-bold">Aug 2022 - May 2026</span>
-                      <span className="block text-sm text-[#5c4239] font-bold">CGPA: 8.55</span>
+                      <span className="block text-sm text-[#5c4239] font-bold">CGPA: 8.64</span>
                     </div>
                   </div>
                 </div>

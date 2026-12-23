@@ -470,7 +470,7 @@ const Portfolio = () => {
                 ThermalODE: A physics-informed simulator for HPC clusters with dual-GPU NVIDIA V100 nodes
               </h3>
               <div className="text-[#dcd6ce] text-sm text-justify mb-6">
-                Future Generation Computer Systems
+                Future Generation Computer Systems (Q1 Journal)
               </div>
               <div className="flex flex-wrap gap-4">
                 <a 

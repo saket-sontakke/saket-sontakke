@@ -463,6 +463,26 @@ const Portfolio = () => {
             <BookOpen className="text-[#8c6b5d]" /> Publications
           </h2>
           <div className="grid gap-6">
+
+            {/* ThermalODE Publication */}
+            <div className="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-[#8c6b5d] hover:bg-white/10 transition-all transform hover:-translate-y-1">
+              <h3 className="text-xl font-bold mb-3 leading-tight">
+                ThermalODE: A physics-informed simulator for HPC clusters with dual-GPU NVIDIA V100 nodes
+              </h3>
+              <div className="text-[#dcd6ce] text-sm text-justify mb-6">
+                Future Generation Computer Systems
+              </div>
+              <div className="flex flex-wrap gap-4">
+                <a 
+                  href="https://doi.org/10.1016/j.future.2026.108976" 
+                  target="_blank" 
+                  rel="noreferrer" 
+                  className="flex items-center gap-2 text-sm font-medium border border-white/20 px-4 py-2 rounded-lg hover:bg-[#8c6b5d] hover:border-[#8c6b5d] transition-all"
+                >
+                  <ExternalLink size={16} /> Visit Site
+                </a>
+              </div>
+            </div>
             
             {/* QUAiL Publication */}
             <div className="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-[#8c6b5d] hover:bg-white/10 transition-all transform hover:-translate-y-1">
